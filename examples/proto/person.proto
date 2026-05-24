@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+
+message RequestMessage {
+    string message = 1;
+}
+
+message ResponseMessage {
+    string message = 1;
+}
+
+
+service GetMessage {
+    rpc GetMessage(RequestMessage) returns(ResponseMessage);
+}
